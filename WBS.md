@@ -1,0 +1,1 @@
+![](https://www.draw.io/#HMirko-Checchia-JCMaxwell-5Ai%2FQuickApp%2Fmaster%2FUntitled%20Diagram.xml)
