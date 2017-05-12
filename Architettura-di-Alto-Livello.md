@@ -9,6 +9,7 @@ Per realizzare l'app sarà necessario l'utilizzo di:
 * Visual Studio per scrivere il codice
 
 L'architettura dell'applicazione è composta da elementi visibili e non.
+
 Visibili
           - area composta da caselle di testo dove inserire i propri dati e iscriversi
           - area dove inserire il testo per inviare un messaggio
