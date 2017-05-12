@@ -10,12 +10,6 @@ Per realizzare l'app sarà necessario l'utilizzo di:
 
 L'architettura dell'applicazione è composta da elementi visibili e non.
 
-### Visibili
-
-          * area composta da caselle di testo dove inserire i propri dati e iscriversi
-          * area dove inserire il testo per inviare un messaggio
-
-### Non visibili
-
-          * elemento come l'orologio per visualizzare l'orario di invio di un messaggio
-          * database per salvare i messaggi e i dati degli utenti registrare
+* Visibili
+     - area composta da caselle di testo dove inserire i propri dati e iscriversi
+     - area dove inserire il testo per inviare un messaggio
