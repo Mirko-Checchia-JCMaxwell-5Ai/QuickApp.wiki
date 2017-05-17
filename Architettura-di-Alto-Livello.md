@@ -17,4 +17,4 @@ L'architettura dell'applicazione è composta da elementi visibili e non.
 * Non visibili
      - elemento come l'orologio per visualizzare l'orario di invio di un messaggio
      - database per salvare i messaggi e i dati degli utenti registrare
-![](https://drive.google.com/drive/folders/0B6FuFsbQwTeseU4xSFQwMFFkZms)
+![](https://github.com/Mirko-Checchia-JCMaxwell-5Ai/QuickApp/blob/master/DOCUMENTI/Architettura%20Alto%20Livello.PNG)
