@@ -11,4 +11,7 @@
 ![](https://github.com/Mirko-Checchia-JCMaxwell-5Ai/QuickApp/blob/master/DOCUMENTI/RBS.JPG)
 
 # Matrice delle responsabilità
-![](https://github.com/Mirko-Checchia-JCMaxwell-5Ai/QuickApp/blob/master/DOCUMENTI/MatriceResponsabilita.JPG)
+![](https://github.com/Mirko-Checchia-JCMaxwell-5Ai/QuickApp/blob/master/DOCUMENTI/MatriceResponsabile.JPG)
+
+# WBS Table
+![](https://github.com/Mirko-Checchia-JCMaxwell-5Ai/QuickApp/blob/master/DOCUMENTI/WBStable.JPG)
