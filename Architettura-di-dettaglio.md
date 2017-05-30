@@ -1,4 +1,4 @@
-![](https://github.com/Mirko-Checchia-JCMaxwell-5Ai/QuickApp/blob/master/IMG/ENTRY.JPG)
+![](https://github.com/Mirko-Checchia-JCMaxwell-5Ai/QuickApp/blob/master/IMG/ENTRY.JPG) <br>
 Nella prima schermata sono presenti due bottoni "Iscriviti" e "Accedi". Il primo porta l'utente alla pagina di iscrizione, la seconda permettere di accedere in caso l'utente sia già registrato.
 
 ![](https://github.com/Mirko-Checchia-JCMaxwell-5Ai/QuickApp/blob/master/IMG/ISCRIZIONE.JPG)
